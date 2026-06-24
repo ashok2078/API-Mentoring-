@@ -191,42 +191,8 @@ tail -5 api.log
 
 Used inside Jenkins Execute Shell step.
 
----
 
-## Git Commands
-
-Initialize repository:
-
-```bash
-git init
-```
-
-Add files:
-
-```bash
-git add .
-```
-
-Commit changes:
-
-```bash
-git commit -m "Initial API Monitoring Project"
-```
-
-Connect GitHub repository:
-
-```bash
-git remote add origin https://github.com/ashok2078/API-Mentoring.git
-```
-
-Push code:
-
-```bash
-git branch -M main
-git push -u origin main
-```
-
-## Learning Outcome
+########### Learning Outcome #######
 
 * Bash Scripting
 * API Monitoring
